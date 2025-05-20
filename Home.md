@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 快速开始
+##  快速开始
 
 📥 [前往发布页下载程序](https://github.com/Riniba/TelegramMonitor/releases/latest)
 
@@ -35,21 +35,21 @@
 
 ---
 
-## 📚 安装与使用说明
+##  安装与使用说明
 
 - 💻 [Windows 安装与使用指南](./Windows-安装与使用)
 - 🐧 [Linux 安装与使用指南](./Linux-安装与使用)
 
 ---
 
-## 🔧 系统要求
+##  系统要求
 
 - 能直连 Telegram 或已配置可用的系统级代理（如 v2rayN Tun 模式）
 - 默认监听端口为 `5005`，可在 `appsettings.json` 中修改
 
 ---
 
-## 📞 联系方式
+##  联系方式
 
 - Telegram 联系作者：[https://t.me/Riniba](https://t.me/Riniba)
 - Telegram 用户交流群：[https://t.me/RinibaGroup](https://t.me/RinibaGroup)
