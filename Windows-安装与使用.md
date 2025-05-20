@@ -75,6 +75,14 @@ D:\TelegramMonitor\
 
 5. 选择代理模式，填写代理后点击 **设置代理** 按钮。
 
+   | 代理模式 | 说明                                                         |
+   | -------- | ------------------------------------------------------------ |
+   | 跟随系统 | 推荐使用 [v2rayN](https://github.com/2dust/v2rayN)  以管理员运行 并在[v2rayN](https://github.com/2dust/v2rayN) 主界面最下方打开 **启用TUN** |
+   | SOCKS    | 格式：host:port 或host:port:username:password                |
+   | MTProxy  | telegram格式代理 格式：http:/t.me/proxy..                    |
+
+   
+
    > ⚠️ **重要说明**
    >
    > 如果你使用了 [v2rayN](https://github.com/2dust/v2rayN) 并希望通过系统代理（而不启用 TUN 模式）：
