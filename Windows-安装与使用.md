@@ -26,9 +26,9 @@ D:\TelegramMonitor\
 
 ##  2. 运行程序
 
-1. 双击运行程序如：`D:\TelegramMonitor\TelegramMonitor.exe`
 
-2. 修改数据库配置，在 `appsettings.json` 文件中修改 `"DbConnection"` 节点下的内容：
+
+1. 修改数据库配置，在 `appsettings.json` 文件中修改 `"DbConnection"` 节点下的内容：
 
    - `DbType` 是 **数据库类型**，默认是 `Sqlite`，如无特殊需求无需更改，可选值：
      `MySql、SqlServer、Sqlite、Oracle、PostgreSQL、Dm、Kdbndp、Oscar、MySqlConnector、Access、OpenGauss、QuestDB、HG、ClickHouse、GBase、Odbc、Custom`
@@ -43,7 +43,7 @@ D:\TelegramMonitor\
 
    > 数据库存放的是监控的关键词数据，如无特殊需求，使用默认配置即可。
 
-3. 默认端口是 `5005`，如需修改端口，可在 `appsettings.json` 中修改 `"Urls"`：
+2. 默认端口是 `5005`，如需修改端口，可在 `appsettings.json` 中修改 `"Urls"`：
 
    ```json
    "Urls": "http://*:5005"
@@ -64,6 +64,8 @@ D:\TelegramMonitor\
    > ```
    >
    > 程序如果多开，必须为每个实例分配不同端口号。
+
+3. 双击运行程序如：`D:\TelegramMonitor\TelegramMonitor.exe`
 
 4. 打开浏览器，进入 Telegram 管理界面：
 
