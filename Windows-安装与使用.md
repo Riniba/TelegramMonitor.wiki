@@ -1,4 +1,4 @@
-# 💻 Windows 安装与使用指南
+#  Windows 安装与使用指南
 
 本页将指导你如何在 Windows 系统中部署和运行 TelegramMonitor 项目。
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📦 1. 下载程序
+##  1. 下载程序
 
 请根据你的系统架构选择对应版本的压缩包，从 [Releases 页面](https://github.com/Riniba/TelegramMonitor/releases/latest) 下载：
 
@@ -24,7 +24,7 @@ D:\TelegramMonitor\
 
 ---
 
-## ⚙️ 2. 运行程序
+##  2. 运行程序
 
 1. 双击运行程序如：`D:\TelegramMonitor\TelegramMonitor.exe`
 
@@ -100,7 +100,7 @@ D:\TelegramMonitor\
 
 ---
 
-## 🧩 附加说明
+##  附加说明
 
 - 程序为绿色版，无需安装，解压即用
 - 如需后台运行，可配合以下方式：
@@ -109,7 +109,7 @@ D:\TelegramMonitor\
 
 ---
 
-## 📞 联系与支持
+##  联系与支持
 
 - Telegram 联系作者：[https://t.me/Riniba](https://t.me/Riniba)
 - Telegram 交流群：[https://t.me/RinibaGroup](https://t.me/RinibaGroup)
