@@ -79,9 +79,7 @@ D:\TelegramMonitor\
    | -------- | ------------------------------------------------------------ |
    | 跟随系统 | 推荐使用 [v2rayN](https://github.com/2dust/v2rayN)  以管理员运行 并在[v2rayN](https://github.com/2dust/v2rayN) 主界面最下方打开 **启用TUN** |
    | SOCKS    | 格式：host:port 或host:port:username:password                |
-   | MTProxy  | telegram格式代理 格式：http:/t.me/proxy..                    |
-
-   
+   | MTProxy  | `telegram格式代理 格式：http:/t.me/proxy..`                  |
 
    > ⚠️ **重要说明**
    >
