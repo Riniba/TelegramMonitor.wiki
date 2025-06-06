@@ -1,4 +1,3 @@
-#  Windows 安装与使用指南
 
 本页将指导你如何在 Windows 系统中部署和运行 TelegramMonitor 项目。
 
