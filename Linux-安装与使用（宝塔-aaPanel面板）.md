@@ -58,7 +58,7 @@
 
 #### 配置 `appsettings.json`
 
-使用 1Panel 编辑器打开：
+使用 宝塔自带的 编辑器打开：
 
 ```
 /www/wwwroot/riniba.net/appsettings.json
