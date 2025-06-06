@@ -1,6 +1,3 @@
-# Linux 安装与使用（宝塔/aaPanel面板）
-
-
 > ⚠️ 注意：服务器**必须可以直连 Telegram**，否则程序将无法运行。
 
 ---
@@ -190,7 +187,7 @@
    你的https://你绑定的域名/keywords.html
    如：https://riniba.net/keywords.html
    ```
-6. 关键词教程
+7. 关键词教程
  * [关键词教程](./关键词使用教程)
 
 ---
