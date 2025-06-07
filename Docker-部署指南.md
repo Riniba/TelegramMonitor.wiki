@@ -80,6 +80,14 @@ docker --version
 docker run hello-world
 ```
 
+> **注意**：如果遇到权限错误 `permission denied while trying to connect to the Docker daemon socket`，请执行以下命令后重新登录：
+> 
+> ```bash
+> # 重新登录以应用用户组变更
+> newgrp docker
+> # 或者注销后重新登录系统
+> ```
+
 ## 部署方式
 
 ### 基础部署
@@ -105,7 +113,9 @@ docker run -d \
   ghcr.io/riniba/telegrammonitor:latest
 ```
 
-### Docker Compose 部署
+### Docker Compose 部署（推荐）
+
+创建 `docker-compose.yml` 文件：
 
 ```yaml
 version: '3.8'
@@ -122,6 +132,8 @@ services:
     environment:
       - ASPNETCORE_ENVIRONMENT=Production
 ```
+
+启动服务：
 
 ```bash
 docker-compose up -d
@@ -178,23 +190,45 @@ docker run -d \
 
 ## 管理命令
 
+### 基本操作
+
 ```bash
+# 查看运行中的容器
 docker ps
+
+# 查看日志
 docker logs telegram-monitor
+
+# 实时查看日志
 docker logs -f telegram-monitor
+
+# 进入容器
 docker exec -it telegram-monitor /bin/sh
+
+# 重启容器
 docker restart telegram-monitor
+
+# 停止容器
 docker stop telegram-monitor
+
+# 启动容器
 docker start telegram-monitor
+
+# 删除容器
 docker rm telegram-monitor
 ```
 
 ### 更新应用
 
 ```bash
+# 拉取最新镜像
 docker pull ghcr.io/riniba/telegrammonitor:latest
+
+# 停止并删除旧容器
 docker stop telegram-monitor
 docker rm telegram-monitor
+
+# 运行新容器
 docker run -d \
   --name telegram-monitor \
   --restart unless-stopped \
@@ -203,14 +237,95 @@ docker run -d \
   ghcr.io/riniba/telegrammonitor:latest
 ```
 
-## 故障排除
+### 使用 Docker Compose 更新
 
 ```bash
+# 拉取最新镜像并重启服务
+docker-compose pull
+docker-compose up -d
+```
+
+## 故障排除
+
+### 常见问题及解决方案
+
+#### 1. 端口占用问题
+
+```bash
+# 检查端口占用
 netstat -tulpn | grep :5005
+# 或使用 ss 命令
+ss -tulpn | grep :5005
+
+# 解决方案：更换端口
+docker run -d \
+  --name telegram-monitor \
+  --restart unless-stopped \
+  -p 5006:5005 \
+  ghcr.io/riniba/telegrammonitor:latest
+```
+
+#### 2. 容器启动失败
+
+```bash
+# 查看详细日志
 docker logs telegram-monitor
-docker pull ghcr.io/riniba/telegrammonitor:latest
+
+# 检查容器状态
+docker ps -a
+
+# 检查镜像是否正确
+docker images | grep telegrammonitor
+```
+
+#### 3. Docker 服务状态问题
+
+```bash
+# 检查 Docker 服务状态
+sudo systemctl status docker
+
+# 启动 Docker 服务
+sudo systemctl start docker
+
+# 设置开机自启
+sudo systemctl enable docker
+
+# 检查 Docker socket 权限
+ls -la /var/run/docker.sock
+```
+
+#### 4. Docker 权限问题
+
+如果遇到 `permission denied while trying to connect to the Docker daemon socket` 错误：
+
+```bash
+# 检查当前用户是否在 docker 组中
+groups $USER
+
+# 如果没有显示 docker 组，重新添加用户到 docker 组
+sudo usermod -aG docker $USER
+
+# 重新应用用户组变更（无需重启）
+newgrp docker
+
+# 或者重启 Docker 服务
+sudo systemctl restart docker
+
+# 验证修复
+docker run hello-world
+```
+
+#### 5. 资源不足
+
+```bash
+# 检查容器资源使用情况
 docker stats telegram-monitor
+
+# 清理 Docker 资源
 docker system prune
+
+# 清理未使用的镜像
+docker image prune
 ```
 
 ## 支持
