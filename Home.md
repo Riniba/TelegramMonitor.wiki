@@ -40,6 +40,7 @@
 - 💻 [Windows 安装与使用指南](./Windows-安装与使用)
 - 🐧 [Linux-安装与使用（1panel面板）](./Linux-安装与使用（1panel面板）)
 - 🐧 [Linux-安装与使用（宝塔-aaPanel面板）](./Linux-安装与使用（宝塔-aaPanel面板）)
+- 🐧 [Docker 部署指南](./Docker-部署指南)
 - 💻 [关键词使用教程](./关键词使用教程)
 
 ---
