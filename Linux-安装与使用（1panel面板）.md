@@ -153,9 +153,9 @@
 
 | 项目     | 内容                                                         |
 | -------- | ------------------------------------------------------------ |
-| 名称     | `TelegramStickerPorter`                                      |
+| 名称     | `TelegramMonitor`                                      |
 | 启动用户 | `root`                                                       |
-| 启动命令 | `/opt/1panel/apps/openresty/openresty/www/sites/riniba.net/index/TelegramStickerPorter` |
+| 启动命令 | `/opt/1panel/apps/openresty/openresty/www/sites/riniba.net/index/TelegramMonitor` |
 | 启动目录 | `/opt/1panel/apps/openresty/openresty/www/sites/riniba.net/index` |
 | 进程数量 | `1`                                                          |
 
